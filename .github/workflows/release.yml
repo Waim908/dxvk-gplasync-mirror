@@ -16,7 +16,7 @@ jobs:
           get_dl_url="$(curl -sSL $repo/releases/latest | grep "browser_download_url" | grep ALL_VERSION.sh | sed 's/.*"browser_download_url": "\(.*\)".*/\1/')"
           if [[ -z $get_dl_url ]]; then
             echo "get URL faild"
-            exit 1
+            get_dl_url="$(curl -sSL $repo/releases/latest | grep "browser_download_url" | grep ALL_VERSION.sh | sed 's/.*"browser_download_url": "\(.*\)".*/\1/')" || exit 1
           fi
           wget -O ALL_VERSION.sh "$get_dl_url"
 
