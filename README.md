@@ -13,7 +13,7 @@
 
 防止禁用
 
-2025.12.5
+2026.1.13
 
 # Thanks
 [Ph42oN/dxvk-gplasync](https://gitlab.com/Ph42oN/dxvk-gplasync)
