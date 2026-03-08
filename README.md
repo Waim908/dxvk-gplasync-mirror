@@ -8,12 +8,11 @@
 
 ```release-manual.yml``` <= 手动触发
 
+# AUTO(UTC)
 
-# others
+- Laster Check:
 
-防止禁用
 
-2026.1.13
 
 # Thanks
 [Ph42oN/dxvk-gplasync](https://gitlab.com/Ph42oN/dxvk-gplasync)
